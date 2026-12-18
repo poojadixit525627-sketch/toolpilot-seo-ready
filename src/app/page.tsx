@@ -19,9 +19,9 @@ import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
-  title: `${SITE_NAME} – Free Online Tools for Work, Money, Career & Everyday Life`,
+  title: `${SITE_NAME} – Free Online Tools`,
   description:
-    "91+ free online tools — PDF converters and compressors, image resizers, income tax and EMI calculators, resume and ATS checkers, and more. Free, no signup, no install.",
+    "91+ free online tools: PDF, image, tax & EMI calculators, resume and ATS checkers. No signup, no install.",
 };
 
 export const revalidate = 900;

@@ -7,7 +7,7 @@ import { AuthorBio } from "@/components/seo/author-bio";
 
 export const metadata: Metadata = {
   title: "About ToolPilot – Our Mission, Values & Team",
-  description: "Learn about ToolPilot's mission to make useful online tools accessible to everyone. Privacy-first, always free, simple and fast. Built by creators who believe in open access.",
+  description: "About ToolPilot's mission: free, privacy-first online tools for everyone. Simple, fast, and built for open access.",
   alternates: { canonical: `${SITE_URL}/about` },
 };
 

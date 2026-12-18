@@ -45,11 +45,28 @@ export default async function ToolsPage({ searchParams }: Props) {
       ) : (
         <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-2">All Tools</h1>
       )}
-      <p className="text-gray-500 dark:text-gray-400 mb-8">
+      <p className="text-gray-500 dark:text-gray-400 mb-4">
         {query
           ? `${results.length} tool${results.length === 1 ? "" : "s"} found`
           : `Browse ${allTools.length}+ free online tools organized by category`}
       </p>
+
+      {!query && (
+        <section className="mb-8 max-w-3xl text-sm leading-relaxed text-gray-600 dark:text-gray-300">
+          <p className="mb-3">
+            ToolPilot is a collection of free browser-based tools for everyday work. Most tools run directly in your
+            browser, so your files stay on your device instead of being uploaded to a server. You can convert and
+            compress PDFs, resize images, calculate tax and EMI, check a resume for ATS compatibility, format JSON, and
+            more — without creating an account or installing software.
+          </p>
+          <p>
+            Pick a category below to explore its tools, or use the search box to jump straight to a specific task. Every
+            tool page explains what it does, lists its limits, and includes a short guide where the underlying rules
+            (such as tax slabs or file-size caps) matter. If a tool needs a server, the privacy policy states exactly
+            what is processed and for how long.
+          </p>
+        </section>
+      )}
 
       <BannerAd slotId={ADS.toolsList} className="mb-8" />
 
