@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g opacity="0.08" fill="none" stroke="#ffffff" stroke-width="1">
+    <path d="M0 120 H1280 M0 240 H1280 M0 360 H1280 M0 480 H1280 M0 600 H1280"/>
+    <path d="M160 0 V720 M320 0 V720 M480 0 V720 M640 0 V720 M800 0 V720 M960 0 V720 M1120 0 V720"/>
+  </g>
+
+  <!-- glow -->
+  <ellipse cx="640" cy="300" rx="360" ry="180" fill="#3b82f6" opacity="0.18"/>
+
+  <!-- T monogram -->
+  <g transform="translate(640 232)">
+    <rect x="-116" y="-72" width="232" height="30" rx="8" fill="#ffffff"/>
+    <rect x="-19" y="-72" width="38" height="150" fill="#ffffff"/>
+    <rect x="-116" y="56" width="232" height="30" rx="8" fill="#ffffff"/>
+  </g>
+
+  <!-- Brand -->
+  <text x="640" y="430" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="1">ToolPilot</text>
+  <rect x="530" y="452" width="220" height="6" rx="3" fill="url(#accent)"/>
+
+  <!-- Tagline -->
+  <text x="640" y="520" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="32" font-weight="500" fill="#dbeafe">Free Online Tools for Work, Money, Career &amp; Everyday Life</text>
+
+  <!-- footer strip -->
+  <text x="640" y="646" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#bfdbfe" letter-spacing="2">100+ FREE TOOLS  •  PRIVATE BY DESIGN  •  NO SIGNUP</text>
+</svg>
